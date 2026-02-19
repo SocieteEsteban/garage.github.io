@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking vélos | GARAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="layout">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header"><a href="../index.html" class="logo">🏢 GARAGE</a><button class="sidebar-close"
+                    onclick="toggleSidebar()">✕</button></div>
+            <div class="sidebar-nav">
+                <a href="../index.html" class="nav-item">🏠 Soyez les bienvenus à GARAGE</a>
+                <a href="../philosophie.html" class="nav-item">💡 Philosophie GARAGE</a>
+                <a href="../horaires.html" class="nav-item">🕐 Les horaires d'ouverture</a>
+                <a href="../team.html" class="nav-item">👥 La team GARAGE</a>
+                <a href="../contact.html" class="nav-item">📬 Nous contacter</a>
+                <a href="../evenements.html" class="nav-item">🎉 EVENEMENTS</a>
+                <div class="nav-section">Infos Tech</div>
+                <a href="../tech/wifi.html" class="nav-item nav-child">📶 Accès Wifi</a>
+                <a href="../tech/cle-digitale.html" class="nav-item nav-child">🔑 Clé digitale</a>
+                <a href="../tech/imprimantes.html" class="nav-item nav-child">🖨️ Imprimantes</a>
+                <a href="../tech/materiel-av.html" class="nav-item nav-child">📽️ Matériels audio et vidéo</a>
+                <div class="nav-section">Règles de vie</div>
+                <a href="../reglement-interieur.html" class="nav-item">📋 Règlement intérieur</a>
+                <div class="nav-section">Les différents espaces</div>
+                <a href="salles-reunion.html" class="nav-item nav-child">🏛️ Les salles de réunion</a>
+                <a href="tisanerie.html" class="nav-item nav-child">☕ La tisanerie au RDC</a>
+                <a href="salle-manger.html" class="nav-item nav-child">🍽️ La Salle à manger à l'étage</a>
+                <a href="espace-repro.html" class="nav-item nav-child">🖨️ L'espace Repro</a>
+                <a href="parking-velos.html" class="nav-item nav-child active">🚲 Parking vélos</a>
+                <a href="affaires-personnelles.html" class="nav-item nav-child">🎒 Les affaires personnelles</a>
+                <a href="objets-trouves.html" class="nav-item nav-child">📦 La box des objets trouvés</a>
+                <div class="nav-section">Accès à GARAGE</div>
+                <a href="../acces/comment-venir.html" class="nav-item nav-child">🗺️ Comment venir à GARAGE ?</a>
+                <a href="../acces/circuler.html" class="nav-item nav-child">🚶 Comment circuler dans GARAGE ?</a>
+                <a href="../colis/reception.html" class="nav-item nav-child">📮 Réception courrier et colis</a>
+            </div>
+        </nav>
+        <main class="content">
+            <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+            <div class="page-content article">
+                <span class="badge badge-green">🚲 Espaces</span>
+                <h1>Parking vélos</h1>
+                <p style="font-size:18px; color:var(--gold); font-style:italic; margin-bottom:24px;">Ici, on reste clean
+                    et on la joue collectif 🤝</p>
+
+                <div class="horaire-item" style="margin-bottom:24px;">
+                    <span class="horaire-label">📍 Emplacement</span>
+                    <span class="horaire-time">Sous-sol (R-1)</span>
+                </div>
+                <div class="horaire-item" style="margin-bottom:24px;">
+                    <span class="horaire-label">🚲 Capacité</span>
+                    <span class="horaire-time">24 places</span>
+                </div>
+
+                <p>Le local est accessible aux horaires d'ouverture de GARAGE, sauf rares exceptions.</p>
+
+                <div class="info-box">
+                    <p>🚶 <strong>Respectez les autres :</strong> Merci de circuler <strong>pied à terre</strong> avec
+                        votre vélo dans GARAGE et de rester discret lorsque vous stationnez votre deux-roues.</p>
+                </div>
+
+                <div class="info-box accent">
+                    <p>⚠️ GARAGE décline toute responsabilité en cas de <strong>vol ou de détérioration</strong> de
+                        biens personnels pouvant survenir dans cet espace.</p>
+                </div>
+
+                <div class="nav-footer">
+                    <a href="espace-repro.html" class="btn-prev">← L'espace Repro</a>
+                    <a href="affaires-personnelles.html" class="btn-next">Les affaires personnelles →</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../script.js"></script>
+</body>
+
+</html>

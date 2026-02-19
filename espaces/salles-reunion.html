@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les salles de réunion | GARAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="layout">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header"><a href="../index.html" class="logo">🏢 GARAGE</a><button class="sidebar-close"
+                    onclick="toggleSidebar()">✕</button></div>
+            <div class="sidebar-nav">
+                <a href="../index.html" class="nav-item">🏠 Soyez les bienvenus à GARAGE</a>
+                <a href="../philosophie.html" class="nav-item">💡 Philosophie GARAGE</a>
+                <a href="../horaires.html" class="nav-item">🕐 Les horaires d'ouverture</a>
+                <a href="../team.html" class="nav-item">👥 La team GARAGE</a>
+                <a href="../contact.html" class="nav-item">📬 Nous contacter</a>
+                <a href="../evenements.html" class="nav-item">🎉 EVENEMENTS</a>
+                <div class="nav-section">Infos Tech</div>
+                <a href="../tech/wifi.html" class="nav-item nav-child">📶 Accès Wifi</a>
+                <a href="../tech/cle-digitale.html" class="nav-item nav-child">🔑 Clé digitale</a>
+                <a href="../tech/imprimantes.html" class="nav-item nav-child">🖨️ Imprimantes</a>
+                <a href="../tech/materiel-av.html" class="nav-item nav-child">📽️ Matériels audio et vidéo</a>
+                <div class="nav-section">Règles de vie</div>
+                <a href="../reglement-interieur.html" class="nav-item">📋 Règlement intérieur</a>
+                <div class="nav-section">Les différents espaces</div>
+                <a href="salles-reunion.html" class="nav-item nav-child active">🏛️ Les salles de réunion</a>
+                <a href="tisanerie.html" class="nav-item nav-child">☕ La tisanerie au RDC</a>
+                <a href="salle-manger.html" class="nav-item nav-child">🍽️ La Salle à manger à l'étage</a>
+                <a href="espace-repro.html" class="nav-item nav-child">🖨️ L'espace Repro</a>
+                <a href="parking-velos.html" class="nav-item nav-child">🚲 Parking vélos</a>
+                <a href="affaires-personnelles.html" class="nav-item nav-child">🎒 Les affaires personnelles</a>
+                <a href="objets-trouves.html" class="nav-item nav-child">📦 La box des objets trouvés</a>
+                <div class="nav-section">Accès à GARAGE</div>
+                <a href="../acces/comment-venir.html" class="nav-item nav-child">🗺️ Comment venir à GARAGE ?</a>
+                <a href="../acces/circuler.html" class="nav-item nav-child">🚶 Comment circuler dans GARAGE ?</a>
+                <a href="../colis/reception.html" class="nav-item nav-child">📮 Réception courrier et colis</a>
+            </div>
+        </nav>
+        <main class="content">
+            <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+            <div class="page-content article">
+                <span class="badge badge-gold">🏛️ Espaces</span>
+                <h1>Les salles de réunion</h1>
+                <p>GARAGE dispose de plusieurs salles de réunion disponibles sur réservation pour les Habitants.</p>
+
+                <div class="sub-cards">
+                    <div class="sub-card">
+                        <div class="sub-card-icon">📅</div>
+                        <div class="sub-card-text">
+                            <h4>Salles de réunion sur réservation</h4>
+                            <p>Réservez votre salle en avance selon vos besoins</p>
+                        </div>
+                    </div>
+                    <div class="sub-card">
+                        <div class="sub-card-icon">📆</div>
+                        <div class="sub-card-text">
+                            <h4>Via Google Agenda</h4>
+                            <p>Enregistrez les salles sur votre Google Agenda pour faciliter la réservation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <p>📋 <strong>Règle importante :</strong> Il n'est pas possible de réserver une salle de réunion
+                        <strong>deux jours consécutifs</strong>. Les réservations longues sont à éviter sauf dérogation
+                        de l'Équipe GARAGE.</p>
+                </div>
+
+                <div class="info-box accent">
+                    <p>⚠️ Une salle de réunion doit rester disponible et ne peut être utilisée comme espace privatif de
+                        travail prolongé. Dès qu'une réunion est terminée, la salle doit être libérée.</p>
+                </div>
+
+                <div class="nav-footer">
+                    <a href="../reglement-interieur.html" class="btn-prev">← Règlement intérieur</a>
+                    <a href="tisanerie.html" class="btn-next">La tisanerie au RDC →</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../script.js"></script>
+</body>
+
+</html>

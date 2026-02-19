@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La team GARAGE | GARAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="layout">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">🏢 GARAGE</a>
+                <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+            </div>
+            <div class="sidebar-nav">
+                <a href="index.html" class="nav-item">🏠 Soyez les bienvenus à GARAGE</a>
+                <a href="philosophie.html" class="nav-item">💡 Philosophie GARAGE</a>
+                <a href="horaires.html" class="nav-item">🕐 Les horaires d'ouverture</a>
+                <a href="team.html" class="nav-item active">👥 La team GARAGE</a>
+                <a href="contact.html" class="nav-item">📬 Nous contacter</a>
+                <a href="evenements.html" class="nav-item">🎉 EVENEMENTS</a>
+                <div class="nav-section">Infos Tech</div>
+                <a href="tech/wifi.html" class="nav-item nav-child">📶 Accès Wifi</a>
+                <a href="tech/cle-digitale.html" class="nav-item nav-child">🔑 Clé digitale</a>
+                <a href="tech/imprimantes.html" class="nav-item nav-child">🖨️ Imprimantes</a>
+                <a href="tech/materiel-av.html" class="nav-item nav-child">📽️ Matériels audio et vidéo</a>
+                <div class="nav-section">Règles de vie</div>
+                <a href="reglement-interieur.html" class="nav-item">📋 Règlement intérieur</a>
+                <div class="nav-section">Les différents espaces</div>
+                <a href="espaces/salles-reunion.html" class="nav-item nav-child">🏛️ Les salles de réunion</a>
+                <a href="espaces/tisanerie.html" class="nav-item nav-child">☕ La tisanerie au RDC</a>
+                <a href="espaces/salle-manger.html" class="nav-item nav-child">🍽️ La Salle à manger à l'étage</a>
+                <a href="espaces/espace-repro.html" class="nav-item nav-child">🖨️ L'espace Repro</a>
+                <a href="espaces/parking-velos.html" class="nav-item nav-child">🚲 Parking vélos</a>
+                <a href="espaces/affaires-personnelles.html" class="nav-item nav-child">🎒 Les affaires personnelles</a>
+                <a href="espaces/objets-trouves.html" class="nav-item nav-child">📦 La box des objets trouvés</a>
+                <div class="nav-section">Accès à GARAGE</div>
+                <a href="acces/comment-venir.html" class="nav-item nav-child">🗺️ Comment venir à GARAGE ?</a>
+                <a href="acces/circuler.html" class="nav-item nav-child">🚶 Comment circuler dans GARAGE ?</a>
+                <a href="colis/reception.html" class="nav-item nav-child">📮 Réception courrier et colis</a>
+            </div>
+        </nav>
+        <main class="content">
+            <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+            <div class="page-content article">
+                <span class="badge badge-red">👥 Team</span>
+                <h1>La team GARAGE</h1>
+
+                <div class="info-box">
+                    <p>L'équipe GARAGE est là pour vous accompagner au quotidien. N'hésitez pas à les solliciter !</p>
+                </div>
+
+                <div class="sub-cards">
+                    <div class="sub-card">
+                        <div class="sub-card-icon">👩‍💼</div>
+                        <div class="sub-card-text">
+                            <h4>Albert – Espaces & Matériel</h4>
+                            <p>Pour vos besoins urgents en termes d'espaces ou de matériel</p>
+                            <p style="margin-top: 6px;"><a href="tel:0750661735">📞 07 50 66 17 35</a></p>
+                        </div>
+                    </div>
+                    <div class="sub-card">
+                        <div class="sub-card-icon">📧</div>
+                        <div class="sub-card-text">
+                            <h4>Isis Poteau – Événementiel</h4>
+                            <p>Responsable événementiel — pour toute demande d'organisation d'événements</p>
+                            <p style="margin-top: 6px;"><a
+                                    href="mailto:isis.poteau@experience-garage.com">isis.poteau@experience-garage.com</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="sub-card">
+                        <div class="sub-card-icon">🏢</div>
+                        <div class="sub-card-text">
+                            <h4>Office Manager</h4>
+                            <p>Pour toutes questions de gestion et d'organisation</p>
+                            <p style="margin-top: 6px;"><a
+                                    href="mailto:officemanager@experience-garage.com">officemanager@experience-garage.com</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <p style="margin-top: 16px; color: var(--text-muted);">Notre équipe est présente à GARAGE du lundi au
+                    vendredi de <strong style="color:var(--text)">8h45 à 12h30</strong> et de <strong
+                        style="color:var(--text)">13h30 à 17h30</strong>.</p>
+
+                <div class="nav-footer">
+                    <a href="horaires.html" class="btn-prev">← Les horaires d'ouverture</a>
+                    <a href="contact.html" class="btn-next">Nous contacter →</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

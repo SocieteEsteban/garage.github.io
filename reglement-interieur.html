@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Règlement intérieur | GARAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="layout">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header"><a href="index.html" class="logo">🏢 GARAGE</a><button class="sidebar-close"
+                    onclick="toggleSidebar()">✕</button></div>
+            <div class="sidebar-nav">
+                <a href="index.html" class="nav-item">🏠 Soyez les bienvenus à GARAGE</a>
+                <a href="philosophie.html" class="nav-item">💡 Philosophie GARAGE</a>
+                <a href="horaires.html" class="nav-item">🕐 Les horaires d'ouverture</a>
+                <a href="team.html" class="nav-item">👥 La team GARAGE</a>
+                <a href="contact.html" class="nav-item">📬 Nous contacter</a>
+                <a href="evenements.html" class="nav-item">🎉 EVENEMENTS</a>
+                <div class="nav-section">Infos Tech</div>
+                <a href="tech/wifi.html" class="nav-item nav-child">📶 Accès Wifi</a>
+                <a href="tech/cle-digitale.html" class="nav-item nav-child">🔑 Clé digitale</a>
+                <a href="tech/imprimantes.html" class="nav-item nav-child">🖨️ Imprimantes</a>
+                <a href="tech/materiel-av.html" class="nav-item nav-child">📽️ Matériels audio et vidéo</a>
+                <div class="nav-section">Règles de vie</div>
+                <a href="reglement-interieur.html" class="nav-item active">📋 Règlement intérieur</a>
+                <div class="nav-section">Les différents espaces</div>
+                <a href="espaces/salles-reunion.html" class="nav-item nav-child">🏛️ Les salles de réunion</a>
+                <a href="espaces/tisanerie.html" class="nav-item nav-child">☕ La tisanerie au RDC</a>
+                <a href="espaces/salle-manger.html" class="nav-item nav-child">🍽️ La Salle à manger à l'étage</a>
+                <a href="espaces/espace-repro.html" class="nav-item nav-child">🖨️ L'espace Repro</a>
+                <a href="espaces/parking-velos.html" class="nav-item nav-child">🚲 Parking vélos</a>
+                <a href="espaces/affaires-personnelles.html" class="nav-item nav-child">🎒 Les affaires personnelles</a>
+                <a href="espaces/objets-trouves.html" class="nav-item nav-child">📦 La box des objets trouvés</a>
+                <div class="nav-section">Accès à GARAGE</div>
+                <a href="acces/comment-venir.html" class="nav-item nav-child">🗺️ Comment venir à GARAGE ?</a>
+                <a href="acces/circuler.html" class="nav-item nav-child">🚶 Comment circuler dans GARAGE ?</a>
+                <a href="colis/reception.html" class="nav-item nav-child">📮 Réception courrier et colis</a>
+            </div>
+        </nav>
+        <main class="content">
+            <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+            <div class="page-content article">
+                <span class="badge badge-red">📋 Règles</span>
+                <h1>Règlement intérieur</h1>
+
+                <!-- TOC -->
+                <div
+                    style="background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:20px 24px; margin-bottom:32px;">
+                    <p style="font-weight:600; margin-bottom:10px;">Table des matières</p>
+                    <ol style="margin-left:16px; display:flex; flex-direction:column; gap:6px;">
+                        <li><a href="#champs-application">Champs d'application</a></li>
+                        <li><a href="#heures-ouverture">Heures d'ouverture du Site</a></li>
+                        <li><a href="#securite">Sécurité du Site</a></li>
+                        <li><a href="#harmonie">Harmonie et Respect</a></li>
+                        <li><a href="#reseau">Réseau informatique</a></li>
+                        <li><a href="#hygiene">Hygiène</a></li>
+                    </ol>
+                </div>
+
+                <div class="info-box accent">
+                    <p>L'accès au Site GARAGE et son usage impliquent l'acceptation pleine et entière du présent
+                        règlement intérieur. Tout manquement peut entraîner une exclusion immédiate du Site GARAGE.</p>
+                </div>
+
+                <h2 id="champs-application">1/ Champs d'application</h2>
+                <p>À titre liminaire, les termes ci-dessous ont la signification suivante :</p>
+                <ul>
+                    <li><strong>Bureau :</strong> prestation consistant au droit d'utilisation d'un ou plusieurs bureaux
+                        affectés au client dans l'espace privatif (accès avec badge).</li>
+                    <li><strong>Client :</strong> personne morale ou physique ayant conclu un Contrat de prestation de
+                        service avec GARAGE.</li>
+                    <li><strong>Habitant :</strong> personne physique faisant partie d'une structure ayant conclu un
+                        Contrat avec GARAGE et bénéficiant d'un accès 24/7 avec badge.</li>
+                    <li><strong>Occupant :</strong> toute personne physique entrant sur le Site GARAGE (Habitants,
+                        prestataires extérieurs, invités, etc.).</li>
+                    <li><strong>Espace Privatif :</strong> espaces accessibles par les Habitants uniquement par badge
+                        sécurisé.</li>
+                    <li><strong>Site GARAGE :</strong> L'ensemble des espaces communs, privatifs et ERP.</li>
+                    <li><strong>Règlement Intérieur :</strong> le présent document, opposable à l'ensemble des occupants
+                        du Site GARAGE.</li>
+                </ul>
+                <p>Le règlement est modifiable « sans préavis » et consultable sur place ou sur demande à <a
+                        href="mailto:officemanager@experience-garage.com">officemanager@experience-garage.com</a>.</p>
+
+                <h2 id="heures-ouverture">2/ Heures d'ouverture du Site</h2>
+                <div class="horaires-grid">
+                    <div class="horaire-item">
+                        <span class="horaire-label">🏢 Espaces privatifs (standard)</span>
+                        <span class="horaire-time">Lun–Ven 8h30–19h00</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="horaire-label">👩‍💼 Membre équipe GARAGE sur site</span>
+                        <span class="horaire-time">Lun–Ven 8h30–18h00</span>
+                    </div>
+                    <div class="horaire-item">
+                        <span class="horaire-label">🔑 Accès 24h/7 (sur demande)</span>
+                        <span class="horaire-time">Sous acceptation préalable</span>
+                    </div>
+                </div>
+
+                <h2 id="securite">3/ Sécurité du Site</h2>
+                <h4>3.1. Règles de sécurité</h4>
+                <p>Le Site est un espace de bureaux régi par les conventions et lois édictées par le Code du travail.
+                </p>
+                <ul>
+                    <li>Il est expressément <strong>interdit d'obstruer</strong> les portes, issues de secours,
+                        passages, couloirs et ascenseurs.</li>
+                    <li>L'espace est entièrement <strong>non fumeur</strong>. Le vapotage n'est pas toléré.</li>
+                    <li>Il est interdit d'introduire des matières inflammables, explosives ou nuisibles à la santé.</li>
+                    <li>Il est interdit de laisser ouvertes les portes de sorties ou les portes palières.</li>
+                    <li>Toute livraison doit faire l'objet d'une information préalable aux équipes d'accueil.</li>
+                </ul>
+                <p>Le courant électrique sert uniquement pour l'éclairage et les ordinateurs. Toute installation
+                    spécifique doit être approuvée par GARAGE.</p>
+
+                <h2 id="harmonie">4/ Harmonie et Respect</h2>
+                <h4>4.1. Philosophie</h4>
+                <p>Voir la <a href="philosophie.html">page Philosophie GARAGE</a> pour les 5 valeurs-clés.</p>
+                <h4>4.2. Respect sur le Site</h4>
+                <p>Chaque Occupant veille à ne pas gêner les autres. <strong>Respect</strong> est le mot-clé du contrat
+                    moral et tacite. Stricte interdiction de tout type de harcèlement ou comportement abusif.</p>
+                <ul>
+                    <li><strong>Open-space :</strong> Discussions prolongées déconseillées — utiliser les espaces prévus
+                        (salles de réunion, phone box, espace collaboratif).</li>
+                    <li><strong>Phone box :</strong> Mutualisées — pas plus de 1h consécutive en période d'affluence.
+                    </li>
+                    <li><strong>Salles de réunion :</strong> Ne peuvent être utilisées comme espace de travail privatif
+                        prolongé. Pas de réservation deux jours consécutifs.</li>
+                    <li><strong>Imprimante :</strong> Usage ponctuel et modéré uniquement.</li>
+                </ul>
+                <h4>4.3. Utilisation du Site</h4>
+                <p>Activités conformes à l'ordre public uniquement. Après usage : remettre les équipements à leur place,
+                    propres et en état de marche. Chaque soir, le dernier Habitant ferme les fenêtres et éteint les
+                    lumières.</p>
+                <p>La présence de personnes mineures dans les espaces privatifs est <strong>strictement
+                        interdite</strong> (sauf stagiaires avec convention de stage).</p>
+
+                <h2 id="reseau">5/ Réseau informatique</h2>
+                <p>Capacité du réseau : <strong>1 Gigabit Parallèle</strong>.</p>
+                <p>L'Occupant s'engage à ne pas utiliser le réseau pour exercer une activité illicite et à ne pas
+                    exploiter la bande passante d'une manière nuisible aux autres Occupants.</p>
+                <div class="info-box accent">
+                    <p>⚠️ Le réseau internet est <strong>ouvert et non sécurisé</strong>. L'usage d'un VPN est
+                        recommandé. GARAGE ne pourra être tenu responsable de failles de sécurité.</p>
+                </div>
+
+                <h2 id="hygiene">6/ Hygiène</h2>
+                <h4>6.1. Nourriture, boisson et alcool</h4>
+                <ul>
+                    <li>Toute nourriture est <strong>interdite dans l'espace privatif</strong> — salle à manger
+                        disponible au R+1.</li>
+                    <li>Réfrigérateur vidé par l'équipe tous les vendredis (y compris le contenant).</li>
+                    <li>Alcool interdit sauf lors de manifestations organisées par GARAGE. Pour un afterwork : demande à
+                        <a href="mailto:hello@experience-GARAGE.com">hello@experience-GARAGE.com</a>.</li>
+                </ul>
+                <h4>6.2. Déchets</h4>
+                <p>Chaque Occupant s'engage à respecter le tri des déchets. Tout dépôt sauvage est interdit.</p>
+                <h4>6.3. Poste de travail</h4>
+                <p>L'Occupant s'engage à laisser son espace de travail propre et ordonné. Le matériel laissé sans
+                    surveillance est sous la responsabilité de son propriétaire. GARAGE décline toute responsabilité en
+                    cas de perte, vol, dégâts.</p>
+
+                <div class="nav-footer">
+                    <a href="tech/materiel-av.html" class="btn-prev">← Matériels audio et vidéo</a>
+                    <a href="espaces/salles-reunion.html" class="btn-next">Les salles de réunion →</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

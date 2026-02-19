@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réception courrier et colis | GARAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <div class="layout">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header"><a href="../index.html" class="logo">🏢 GARAGE</a><button class="sidebar-close"
+                    onclick="toggleSidebar()">✕</button></div>
+            <div class="sidebar-nav">
+                <a href="../index.html" class="nav-item">🏠 Soyez les bienvenus à GARAGE</a>
+                <a href="../philosophie.html" class="nav-item">💡 Philosophie GARAGE</a>
+                <a href="../horaires.html" class="nav-item">🕐 Les horaires d'ouverture</a>
+                <a href="../team.html" class="nav-item">👥 La team GARAGE</a>
+                <a href="../contact.html" class="nav-item">📬 Nous contacter</a>
+                <a href="../evenements.html" class="nav-item">🎉 EVENEMENTS</a>
+                <div class="nav-section">Infos Tech</div>
+                <a href="../tech/wifi.html" class="nav-item nav-child">📶 Accès Wifi</a>
+                <a href="../tech/cle-digitale.html" class="nav-item nav-child">🔑 Clé digitale</a>
+                <a href="../tech/imprimantes.html" class="nav-item nav-child">🖨️ Imprimantes</a>
+                <a href="../tech/materiel-av.html" class="nav-item nav-child">📽️ Matériels audio et vidéo</a>
+                <div class="nav-section">Règles de vie</div>
+                <a href="../reglement-interieur.html" class="nav-item">📋 Règlement intérieur</a>
+                <div class="nav-section">Les différents espaces</div>
+                <a href="../espaces/salles-reunion.html" class="nav-item nav-child">🏛️ Les salles de réunion</a>
+                <a href="../espaces/tisanerie.html" class="nav-item nav-child">☕ La tisanerie au RDC</a>
+                <a href="../espaces/salle-manger.html" class="nav-item nav-child">🍽️ La Salle à manger à l'étage</a>
+                <a href="../espaces/espace-repro.html" class="nav-item nav-child">🖨️ L'espace Repro</a>
+                <a href="../espaces/parking-velos.html" class="nav-item nav-child">🚲 Parking vélos</a>
+                <a href="../espaces/affaires-personnelles.html" class="nav-item nav-child">🎒 Les affaires
+                    personnelles</a>
+                <a href="../espaces/objets-trouves.html" class="nav-item nav-child">📦 La box des objets trouvés</a>
+                <div class="nav-section">Accès à GARAGE</div>
+                <a href="../acces/comment-venir.html" class="nav-item nav-child">🗺️ Comment venir à GARAGE ?</a>
+                <a href="../acces/circuler.html" class="nav-item nav-child">🚶 Comment circuler dans GARAGE ?</a>
+                <a href="reception.html" class="nav-item nav-child active">📮 Réception courrier et colis</a>
+            </div>
+        </nav>
+        <main class="content">
+            <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+            <div class="page-content article">
+                <span class="badge badge-gold">📮 Colis</span>
+                <h1>Réception courrier et colis</h1>
+
+                <div class="horaire-item" style="margin-bottom:24px;">
+                    <span class="horaire-label">📅 Service disponible</span>
+                    <span class="horaire-time">Lundi – Vendredi</span>
+                </div>
+
+                <p>GARAGE réceptionne les courriers, colis, et recommandés pour le compte de ses Habitants.</p>
+
+                <div class="sub-cards">
+                    <div class="sub-card">
+                        <div class="sub-card-icon">📬</div>
+                        <div class="sub-card-text">
+                            <h4>Distribution dans les boîtes aux lettres</h4>
+                            <p>Espace courrier après les phone box au <strong>R+1</strong></p>
+                        </div>
+                    </div>
+                    <div class="sub-card">
+                        <div class="sub-card-icon">🤝</div>
+                        <div class="sub-card-text">
+                            <h4>Remise en main propre</h4>
+                            <p>Pour les colis et recommandés importants</p>
+                        </div>
+                    </div>
+                    <div class="sub-card">
+                        <div class="sub-card-icon">🔔</div>
+                        <div class="sub-card-text">
+                            <h4>Alerte par mail ou SMS</h4>
+                            <p>Vous êtes notifié dès réception de tout colis ou recommandé</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box accent">
+                    <p>⚠️ <strong>Merci de nous prévenir en amont</strong> pour toute réception particulière (colis
+                        volumineux, livraison spéciale, etc.).</p>
+                </div>
+
+                <div class="nav-footer">
+                    <a href="../acces/circuler.html" class="btn-prev">← Comment circuler dans GARAGE ?</a>
+                    <a href="../index.html" class="btn-next">🏠 Retour à l'accueil</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="../script.js"></script>
+</body>
+
+</html>
